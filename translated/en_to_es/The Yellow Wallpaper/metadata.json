@@ -1,0 +1,18 @@
+{
+  "title": "The Yellow Wallpaper",
+  "author": "Charlotte Perkins Gilman",
+  "source_language": "en",
+  "target_language": "es",
+  "chunks": 31,
+  "total_chars": 145862,
+  "total_tokens": 387045,
+  "avg_quality_score": 8.0,
+  "pipeline": "analysis > glossary > draft > review > refine > back_translate > score",
+  "translated_at": "2026-03-15T01:40:59.752162",
+  "files": [
+    "Z:\\Project\\ai\\output\\translated\\en_to_es\\The Yellow Wallpaper\\The Yellow Wallpaper_es.txt",
+    "Z:\\Project\\ai\\output\\translated\\en_to_es\\The Yellow Wallpaper\\The Yellow Wallpaper_es.md",
+    "Z:\\Project\\ai\\output\\translated\\en_to_es\\The Yellow Wallpaper\\The Yellow Wallpaper_bilingual.md",
+    "Z:\\Project\\ai\\output\\translated\\en_to_es\\The Yellow Wallpaper\\The Yellow Wallpaper_process.jsonl"
+  ]
+}
